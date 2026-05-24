@@ -1,5 +1,5 @@
 `timescale 1ns / 1ps
-`include "../rtl/core/mips_defs.sv"
+`include "mips_defs.sv"
 
 module tb_mips_top;
 
